@@ -99,6 +99,51 @@
   "legenda": "Plano de saúde empresarial até 29 vidas. É só disso que a gente cuida.\n\nVeja os preços pelo link na bio.\n\n#planodesaude #planoempresarial #empresas"
  },
  {
+  "id": "fixado-quanto-custa",
+  "quando": "2026-12-25T22:35:07-03:00",
+  "tipo": "carrossel",
+  "grid": true,
+  "sequencia": true,
+  "arquivos": [
+   "midia/fixados/quanto-custa/1.jpg",
+   "midia/fixados/quanto-custa/2.jpg",
+   "midia/fixados/quanto-custa/3.jpg",
+   "midia/fixados/quanto-custa/4.jpg",
+   "midia/fixados/quanto-custa/5.jpg"
+  ],
+  "legenda": "Para você, nada a mais: o preço do plano é o da tabela da operadora. Quem paga a nossa comissão é ela.\n\nFicou com alguma dúvida? Pergunte aqui nos comentários, sem dados pessoais.\n\n#planodesaude #planoempresarial #empresas"
+ },
+ {
+  "id": "fixado-como-funciona",
+  "quando": "2026-12-25T22:35:08-03:00",
+  "tipo": "carrossel",
+  "grid": true,
+  "sequencia": true,
+  "arquivos": [
+   "midia/fixados/como-funciona/1.jpg",
+   "midia/fixados/como-funciona/2.jpg",
+   "midia/fixados/como-funciona/3.jpg",
+   "midia/fixados/como-funciona/4.jpg",
+   "midia/fixados/como-funciona/5.jpg"
+  ],
+  "legenda": "Coloque as idades, compare os preços, escolha e envie os documentos pelo site. Quer alguém junto? Um especialista acompanha.\n\nComece pelo link da bio. Sem cadastro.\n\nOs valores podem mudar após a análise da operadora.\n\n#planodesaude #planoempresarial #empresas"
+ },
+ {
+  "id": "fixado-o-que-a-gente-faz",
+  "quando": "2026-12-25T22:35:09-03:00",
+  "tipo": "carrossel",
+  "grid": true,
+  "sequencia": true,
+  "arquivos": [
+   "midia/fixados/o-que-a-gente-faz/1.jpg",
+   "midia/fixados/o-que-a-gente-faz/2.jpg",
+   "midia/fixados/o-que-a-gente-faz/3.jpg",
+   "midia/fixados/o-que-a-gente-faz/4.jpg",
+   "midia/fixados/o-que-a-gente-faz/5.jpg"
+  ],
+  "legenda": "A gente compara planos de saúde de 10 operadoras para empresas de 1 a 29 vidas. Você vê preço, hospitais e coparticipação lado a lado, e escolhe.\n\nAtendemos o estado de São Paulo e as regiões do Rio, de Brasília e de Belo Horizonte.\n\nNudge Corretora de Seguros e Benefícios Ltda. SUSEP 242161100.\n\n#planodesaude #planoempresarial #empresas"
+ },
+ {
   "id": "2026-12-26-12h-video-01",
   "quando": "2026-12-26T12:00:00-03:00",
   "tipo": "reel",
@@ -262,5 +307,38 @@
   ],
   "capa": "midia/2027-01-02-12h-video-13/capa.jpg",
   "legenda": "Dois planos com a mesma rede. Um custa mais todo mês. O outro custa menos, mas cobra um pouco quando você usa.\n\nUsa pouco? Faça a conta.\nUsa muito? Faça a conta duas vezes.\n\nVocê prefere pagar mais todo mês ou só quando usa? Conta aqui.\n\nO valor por uso e o limite mudam em cada operadora.\n\nVoz gerada por IA.\n\n#planodesaude #planoempresarial #empresas #coparticipacao"
+ },
+ {
+  "id": "2027-01-03-12h-video-17",
+  "quando": "2027-01-03T12:00:00-03:00",
+  "tipo": "reel",
+  "grid": false,
+  "arquivos": [
+   "midia/2027-01-03-12h-video-17/video.mp4"
+  ],
+  "capa": "midia/2027-01-03-12h-video-17/capa.jpg",
+  "legenda": "Carência é o tempo de espera até poder usar cada parte do plano.\n\nUrgência: até 24 horas\nInternação: até 180 dias\nParto: até 300 dias\n\nJá tem plano hoje? Essa espera pode diminuir. Pergunte antes de assinar.\n\nSão os prazos máximos permitidos. Para doença que você já tinha, a espera pode ir até 24 meses em alguns procedimentos. A redução depende da análise da operadora.\nVoz gerada por IA.\n\n#planodesaude #carencia #planoempresarial #empresas"
+ },
+ {
+  "id": "2027-01-04-12h-video-18",
+  "quando": "2027-01-04T12:00:00-03:00",
+  "tipo": "reel",
+  "grid": false,
+  "arquivos": [
+   "midia/2027-01-04-12h-video-18/video.mp4"
+  ],
+  "capa": "midia/2027-01-04-12h-video-18/capa.jpg",
+  "legenda": "Rol da ANS é a lista do que o plano é obrigado a cobrir. Quem faz a lista é a ANS, a agência que fiscaliza os planos.\n\nEstá na lista e no seu tipo de plano? Tem que cobrir. Não está? Em alguns casos ainda pode ter saída. Peça a resposta por escrito.\n\nSalve este post. Um dia ele ajuda.\n\nVale para planos a partir de 1999 ou adaptados. Carência e regras de uso continuam valendo. Fora da lista, a cobertura depende de cumprir todos os critérios definidos pelo STF.\nVoz gerada por IA.\n\n#planodesaude #roldaans #planoempresarial #empresas"
+ },
+ {
+  "id": "2027-01-05-12h-video-16",
+  "quando": "2027-01-05T12:00:00-03:00",
+  "tipo": "reel",
+  "grid": false,
+  "arquivos": [
+   "midia/2027-01-05-12h-video-16/video.mp4"
+  ],
+  "capa": "midia/2027-01-05-12h-video-16/capa.jpg",
+  "legenda": "Coparticipação é dividir a conta com o plano: a mensalidade é menor, e você paga uma parte quando usa.\n\nUsa pouco? Pode compensar. Usa muito? Faça a conta dos dois jeitos antes de escolher.\n\nNo nosso site você vê os planos com e sem coparticipação. Sem cadastro. Link na bio.\n\nValores do vídeo são fictícios. O valor por uso e o limite mudam em cada operadora.\nVoz gerada por IA.\n\n#planodesaude #coparticipacao #planoempresarial #empresas"
  }
 ]
