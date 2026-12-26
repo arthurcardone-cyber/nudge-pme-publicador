@@ -132,15 +132,15 @@
   "legenda": "Nasceu! Agora corre: são 30 dias para colocar o bebê no plano, sem carência.\n\nDepois desse prazo, a história pode ser outra.\n\nConhece alguém que está esperando um bebê? Manda este vídeo.\n\nVale para plano com cobertura de parto e titular que já cumpriu essa carência.\n\nVoz gerada por IA.\n\n#planodesaude #mei #pequenaempresa #gravidez #recemnascido"
  },
  {
-  "id": "2027-01-01-12h-video-13",
+  "id": "2027-01-01-12h-video-15",
   "quando": "2027-01-01T12:00:00-03:00",
   "tipo": "reel",
   "grid": true,
   "arquivos": [
-   "midia/2027-01-01-12h-video-13/video.mp4"
+   "midia/2027-01-01-12h-video-15/video.mp4"
   ],
-  "capa": "midia/2027-01-01-12h-video-13/capa.jpg",
-  "legenda": "Dois planos com a mesma rede. Um custa mais todo mês. O outro custa menos, mas cobra um pouco quando você usa.\n\nUsa pouco? Faça a conta.\nUsa muito? Faça a conta duas vezes.\n\nVocê prefere pagar mais todo mês ou só quando usa? Conta aqui.\n\nO valor por uso e o limite mudam em cada operadora.\n\nVoz gerada por IA.\n\n#planodesaude #mei #pequenaempresa #coparticipacao"
+  "capa": "midia/2027-01-01-12h-video-15/capa.jpg",
+  "legenda": "Ano novo, hora de repensar a vida. Beber mais água, voltar pra academia, cuidar da saúde.\n\nOpa. Da saúde? E o plano, você já conferiu?\n\nBarato, caro ou no preço: veja como o seu está perto dos outros, em cerca de um minuto. Se já for bom, ótimo: começa o ano tranquilo.\n\nLink na bio.\n\nQual é a sua meta para 2027? Conta aqui.\n\nOs planos e valores do vídeo são fictícios. Voz gerada por IA.\n\n#planodesaude #mei #pequenaempresa #anonovo #metas2027"
  },
  {
   "id": "2027-01-01-19h-video-02",
@@ -152,5 +152,16 @@
   ],
   "capa": "midia/2027-01-01-19h-video-02/capa.jpg",
   "legenda": "Negaram o exame. O reembolso não caiu. O reajuste veio alto. Para quem você pergunta?\n\nNa Nudge, você pergunta pra gente. A gente olha a regra, confere a conta e diz o próximo passo.\n\nQual é a sua dúvida sobre o plano? Escreve aqui nos comentários, sem dados pessoais nem de saúde.\n\nApoio e orientação. Cobertura, reembolso e reajuste são decisões da operadora.\n\nVoz gerada por IA.\n\n#planodesaude #mei #pequenaempresa #reembolso"
+ },
+ {
+  "id": "2027-01-02-12h-video-13",
+  "quando": "2027-01-02T12:00:00-03:00",
+  "tipo": "reel",
+  "grid": true,
+  "arquivos": [
+   "midia/2027-01-02-12h-video-13/video.mp4"
+  ],
+  "capa": "midia/2027-01-02-12h-video-13/capa.jpg",
+  "legenda": "Dois planos com a mesma rede. Um custa mais todo mês. O outro custa menos, mas cobra um pouco quando você usa.\n\nUsa pouco? Faça a conta.\nUsa muito? Faça a conta duas vezes.\n\nVocê prefere pagar mais todo mês ou só quando usa? Conta aqui.\n\nO valor por uso e o limite mudam em cada operadora.\n\nVoz gerada por IA.\n\n#planodesaude #mei #pequenaempresa #coparticipacao"
  }
 ]
