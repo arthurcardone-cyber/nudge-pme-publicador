@@ -233,6 +233,9 @@ def main():
         except Exception as e:
             erros += 1
             print("ERRO:", it["id"], e)
+            if it.get("sequencia"):  # mosaico: um quadrado fora de ordem estraga o desenho
+                print("parou: o mosaico precisa sair em ordem")
+                break
         json.dump(pub, open(pub_path, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
 
     # renova o token uma vez por semana (segunda-feira, na primeira rodada depois das 9h UTC)

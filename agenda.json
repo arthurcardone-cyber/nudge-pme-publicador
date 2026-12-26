@@ -1,9 +1,108 @@
 [
  {
+  "id": "mosaico-9",
+  "quando": "2026-12-25T21:44:25-03:00",
+  "tipo": "imagem",
+  "grid": true,
+  "sequencia": true,
+  "arquivos": [
+   "midia/mosaico-abertura/9.jpg"
+  ],
+  "legenda": "Bem-vindo à Nudge PME IA. Compare planos de saúde para a sua empresa pelo link na bio.\n\n#planodesaude #planoempresarial #empresas"
+ },
+ {
+  "id": "mosaico-8",
+  "quando": "2026-12-25T21:44:26-03:00",
+  "tipo": "imagem",
+  "grid": true,
+  "sequencia": true,
+  "arquivos": [
+   "midia/mosaico-abertura/8.jpg"
+  ],
+  "legenda": "A gente ajuda. Ficou na dúvida? Tem especialista para conversar com você.\n\nVeja os preços pelo link na bio.\n\n#planodesaude #planoempresarial #empresas"
+ },
+ {
+  "id": "mosaico-7",
+  "quando": "2026-12-25T21:44:27-03:00",
+  "tipo": "imagem",
+  "grid": true,
+  "sequencia": true,
+  "arquivos": [
+   "midia/mosaico-abertura/7.jpg"
+  ],
+  "legenda": "Você escolhe. A gente mostra preço, hospitais e regras lado a lado.\n\nVeja os preços pelo link na bio.\n\n#planodesaude #planoempresarial #empresas"
+ },
+ {
+  "id": "mosaico-6",
+  "quando": "2026-12-25T21:44:28-03:00",
+  "tipo": "imagem",
+  "grid": true,
+  "sequencia": true,
+  "arquivos": [
+   "midia/mosaico-abertura/6.jpg"
+  ],
+  "legenda": "Sem deixar telefone. Se quiser falar com alguém, é você quem chama.\n\nVeja os preços pelo link na bio.\n\n#planodesaude #planoempresarial #empresas"
+ },
+ {
+  "id": "mosaico-5",
+  "quando": "2026-12-25T21:44:29-03:00",
+  "tipo": "imagem",
+  "grid": true,
+  "sequencia": true,
+  "arquivos": [
+   "midia/mosaico-abertura/5.jpg"
+  ],
+  "legenda": "Sem cadastro. Você vê os preços antes de dizer quem é.\n\nVeja os preços pelo link na bio.\n\n#planodesaude #planoempresarial #empresas"
+ },
+ {
+  "id": "mosaico-4",
+  "quando": "2026-12-25T21:44:30-03:00",
+  "tipo": "imagem",
+  "grid": true,
+  "sequencia": true,
+  "arquivos": [
+   "midia/mosaico-abertura/4.jpg"
+  ],
+  "legenda": "Preço na hora: coloque as idades e veja os planos.\n\nVeja os preços pelo link na bio.\n\n#planodesaude #planoempresarial #empresas"
+ },
+ {
+  "id": "mosaico-3",
+  "quando": "2026-12-25T21:44:31-03:00",
+  "tipo": "imagem",
+  "grid": true,
+  "sequencia": true,
+  "arquivos": [
+   "midia/mosaico-abertura/3.jpg"
+  ],
+  "legenda": "De 1 a 29 vidas. O número mínimo de pessoas muda de operadora para operadora.\n\nVeja os preços pelo link na bio.\n\n#planodesaude #planoempresarial #empresas"
+ },
+ {
+  "id": "mosaico-2",
+  "quando": "2026-12-25T21:44:32-03:00",
+  "tipo": "imagem",
+  "grid": true,
+  "sequencia": true,
+  "arquivos": [
+   "midia/mosaico-abertura/2.jpg"
+  ],
+  "legenda": "Plano de saúde empresarial: pelo CNPJ, para a sua empresa e a sua família.\n\nVeja os preços pelo link na bio.\n\n#planodesaude #planoempresarial #empresas"
+ },
+ {
+  "id": "mosaico-1",
+  "quando": "2026-12-25T21:44:33-03:00",
+  "tipo": "imagem",
+  "grid": true,
+  "sequencia": true,
+  "arquivos": [
+   "midia/mosaico-abertura/1.jpg"
+  ],
+  "legenda": "Plano de saúde empresarial até 29 vidas. É só disso que a gente cuida.\n\nVeja os preços pelo link na bio.\n\n#planodesaude #planoempresarial #empresas"
+ },
+ {
   "id": "2026-12-26-12h-video-01",
   "quando": "2026-12-26T12:00:00-03:00",
   "tipo": "reel",
-  "grid": true,
+  "grid": false,
   "arquivos": [
    "midia/2026-12-26-12h-video-01/video.mp4"
   ],
@@ -14,7 +113,7 @@
   "id": "2026-12-26-19h-video-05",
   "quando": "2026-12-26T19:00:00-03:00",
   "tipo": "reel",
-  "grid": true,
+  "grid": false,
   "arquivos": [
    "midia/2026-12-26-19h-video-05/video.mp4"
   ],
@@ -25,7 +124,7 @@
   "id": "2026-12-27-12h-video-10",
   "quando": "2026-12-27T12:00:00-03:00",
   "tipo": "reel",
-  "grid": true,
+  "grid": false,
   "arquivos": [
    "midia/2026-12-27-12h-video-10/video.mp4"
   ],
@@ -36,7 +135,7 @@
   "id": "2026-12-27-19h-video-07",
   "quando": "2026-12-27T19:00:00-03:00",
   "tipo": "reel",
-  "grid": true,
+  "grid": false,
   "arquivos": [
    "midia/2026-12-27-19h-video-07/video.mp4"
   ],
@@ -47,7 +146,7 @@
   "id": "2026-12-28-12h-video-04",
   "quando": "2026-12-28T12:00:00-03:00",
   "tipo": "reel",
-  "grid": true,
+  "grid": false,
   "arquivos": [
    "midia/2026-12-28-12h-video-04/video.mp4"
   ],
@@ -58,7 +157,7 @@
   "id": "2026-12-28-19h-video-06",
   "quando": "2026-12-28T19:00:00-03:00",
   "tipo": "reel",
-  "grid": true,
+  "grid": false,
   "arquivos": [
    "midia/2026-12-28-19h-video-06/video.mp4"
   ],
@@ -69,7 +168,7 @@
   "id": "2026-12-29-12h-video-11",
   "quando": "2026-12-29T12:00:00-03:00",
   "tipo": "reel",
-  "grid": true,
+  "grid": false,
   "arquivos": [
    "midia/2026-12-29-12h-video-11/video.mp4"
   ],
@@ -80,7 +179,7 @@
   "id": "2026-12-29-19h-video-09",
   "quando": "2026-12-29T19:00:00-03:00",
   "tipo": "reel",
-  "grid": true,
+  "grid": false,
   "arquivos": [
    "midia/2026-12-29-19h-video-09/video.mp4"
   ],
@@ -91,7 +190,7 @@
   "id": "2026-12-30-12h-video-14",
   "quando": "2026-12-30T12:00:00-03:00",
   "tipo": "reel",
-  "grid": true,
+  "grid": false,
   "arquivos": [
    "midia/2026-12-30-12h-video-14/video.mp4"
   ],
@@ -102,7 +201,7 @@
   "id": "2026-12-30-19h-video-12",
   "quando": "2026-12-30T19:00:00-03:00",
   "tipo": "reel",
-  "grid": true,
+  "grid": false,
   "arquivos": [
    "midia/2026-12-30-19h-video-12/video.mp4"
   ],
@@ -113,7 +212,7 @@
   "id": "2026-12-31-12h-video-03",
   "quando": "2026-12-31T12:00:00-03:00",
   "tipo": "reel",
-  "grid": true,
+  "grid": false,
   "arquivos": [
    "midia/2026-12-31-12h-video-03/video.mp4"
   ],
@@ -124,7 +223,7 @@
   "id": "2026-12-31-19h-video-08",
   "quando": "2026-12-31T19:00:00-03:00",
   "tipo": "reel",
-  "grid": true,
+  "grid": false,
   "arquivos": [
    "midia/2026-12-31-19h-video-08/video.mp4"
   ],
@@ -135,7 +234,7 @@
   "id": "2027-01-01-12h-video-15",
   "quando": "2027-01-01T12:00:00-03:00",
   "tipo": "reel",
-  "grid": true,
+  "grid": false,
   "arquivos": [
    "midia/2027-01-01-12h-video-15/video.mp4"
   ],
@@ -146,7 +245,7 @@
   "id": "2027-01-01-19h-video-02",
   "quando": "2027-01-01T19:00:00-03:00",
   "tipo": "reel",
-  "grid": true,
+  "grid": false,
   "arquivos": [
    "midia/2027-01-01-19h-video-02/video.mp4"
   ],
@@ -157,7 +256,7 @@
   "id": "2027-01-02-12h-video-13",
   "quando": "2027-01-02T12:00:00-03:00",
   "tipo": "reel",
-  "grid": true,
+  "grid": false,
   "arquivos": [
    "midia/2027-01-02-12h-video-13/video.mp4"
   ],
