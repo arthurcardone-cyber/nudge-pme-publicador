@@ -1,0 +1,47 @@
+name: publicar
+on:
+  schedule:
+    - cron: "7,27,47 * * * *"   # a cada 20 minutos, fora do minuto cheio
+  workflow_dispatch:
+    inputs:
+      renovar:
+        description: "Renovar o token agora"
+        type: boolean
+        default: false
+      teste:
+        description: "Só testar a conexão (não publica)"
+        type: boolean
+        default: false
+      metricas:
+        description: "Só puxar os números dos posts (não publica)"
+        type: boolean
+        default: false
+permissions:
+  contents: write
+concurrency:
+  group: publicar
+  cancel-in-progress: false
+jobs:
+  publicar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Publicar o que está na hora
+        env:
+          IG_TOKEN: ${{ secrets.IG_TOKEN }}
+          IG_TOKEN_KEY: ${{ secrets.IG_TOKEN_KEY }}
+        run: python publicar.py ${{ inputs.renovar && '--renovar' || '' }} ${{ inputs.teste && '--teste' || '' }} ${{ inputs.metricas && '--metricas' || '' }}
+      - name: Guardar o que foi publicado
+        if: always()
+        run: |
+          git config user.name "robo-nudge-pme"
+          git config user.email "robo@users.noreply.github.com"
+          for f in publicados.json token.enc; do [ -f "$f" ] && git add "$f"; done; true
+          git diff --cached --quiet && exit 0
+          git commit -m "registro de publicação"
+          # o registro TEM de chegar ao GitHub, senão o post sairia de novo: tenta 5 vezes, juntando com o que mudou lá
+          for i in 1 2 3 4 5; do git pull --rebase -q && git push -q && exit 0; sleep $((i*5)); done
+          echo "ERRO: não consegui salvar o registro de publicação"; exit 1
