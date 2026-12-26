@@ -189,6 +189,12 @@ def main():
     if "--teste" in sys.argv:
         lim = req("GET", f"{API}/{uid}/content_publishing_limit?" + urllib.parse.urlencode({"fields": "config,quota_usage", "access_token": tk}))
         print("limite de publicações:", json.dumps(lim))
+        try:  # validade e permissões da chave (a chave em si nunca é mostrada)
+            dt = req("GET", "https://graph.facebook.com/debug_token?" + urllib.parse.urlencode({"input_token": tk, "access_token": tk}))["data"]
+            dia = lambda v: datetime.fromtimestamp(v, timezone.utc).isoformat() if v else "não vence"
+            print("chave: tipo", dt.get("type"), "| vence:", dia(dt.get("expires_at")), "| acesso aos dados até:", dia(dt.get("data_access_expires_at")), "| permissões:", dt.get("scopes"))
+        except Exception as e:
+            print("validade da chave: não consegui ler", str(e)[:200].replace(tk, "***"))
         print("TESTE OK: nada foi publicado")
         return
 
