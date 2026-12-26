@@ -91,8 +91,15 @@ def publica(item, uid, tk):
     else:
         raise ValueError(tipo)
     espera_pronto(cid, tk)
-    mid = req("POST", f"{API}/{uid}/media_publish", {"creation_id": cid, "access_token": tk})["id"]
-    return mid
+    # às vezes o Instagram diz "pronto" e ainda recusa por alguns segundos (erro 2207027: nada foi publicado); aí espera e tenta de novo
+    for tentativa in range(8):
+        try:
+            return req("POST", f"{API}/{uid}/media_publish", {"creation_id": cid, "access_token": tk})["id"]
+        except RuntimeError as e:
+            if "2207027" not in str(e) or tentativa == 7:
+                raise
+            print("ainda não está pronto, tentando de novo em 15 s", flush=True)
+            time.sleep(15)
 
 
 def detecta(tk):
