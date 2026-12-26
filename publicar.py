@@ -18,11 +18,12 @@ import json, os, subprocess, sys, time, urllib.parse, urllib.request
 from datetime import datetime, timedelta, timezone
 
 API = "https://graph.instagram.com/v23.0"   # trocado em detecta() se a chave for do tipo Facebook
-IG_USER_ID = os.environ.get("IG_USER_ID", "")
+IG_USER_ID = os.environ.get("IG_USER_ID", "17841439867500484")
 CONTA = "nudgepme_ia"  # trava: não publica em nenhuma outra conta
 TIPO = "instagram"
 BASE = os.environ.get("MIDIA_BASE", "https://arthurcardone-cyber.github.io/nudge-pme-publicador/")
 AQUI = os.path.dirname(os.path.abspath(__file__))
+ESPERA_MAX = timedelta(hours=5, minutes=15)  # o GitHub só roda a cada 4 a 7 h: a rodada fica esperando o próximo horário
 ATRASO_MAX = timedelta(hours=12)  # não publica nada que passou do horário há mais de 12 h (evita enxurrada)
 
 
@@ -201,6 +202,14 @@ def main():
     if not os.path.exists(lig) or open(lig, encoding="utf-8").read().strip().lower() != "sim":
         print("robô desligado (ligado.txt não diz sim): nada publicado")
         return
+
+    # espera o próximo vídeo, se faltar pouco, para sair no horário certo
+    prox = min((q for it in agenda if it["id"] not in pub and (q := datetime.fromisoformat(it["quando"])) > agora), default=None)
+    atrasado = any(it["id"] not in pub and datetime.fromisoformat(it["quando"]) <= agora for it in agenda)
+    if prox and not atrasado and prox - agora <= ESPERA_MAX:
+        print(f"esperando até {prox:%d/%m %H:%M}", flush=True)
+        time.sleep((prox - agora).total_seconds() + 5)
+        agora = datetime.now(timezone.utc)
 
     erros = 0
     for it in sorted(agenda, key=lambda x: x["quando"]):

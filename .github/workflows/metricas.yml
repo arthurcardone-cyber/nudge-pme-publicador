@@ -8,7 +8,7 @@ on:
 permissions:
   contents: write
 concurrency:
-  group: publicar          # mesma fila do publicador: nunca os dois gravando ao mesmo tempo
+  group: metricas
   cancel-in-progress: false
 jobs:
   metricas:
