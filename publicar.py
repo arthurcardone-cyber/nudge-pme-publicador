@@ -196,6 +196,13 @@ def main():
     if "--teste" in sys.argv:
         lim = req("GET", f"{API}/{uid}/content_publishing_limit?" + urllib.parse.urlencode({"fields": "config,quota_usage", "access_token": tk}))
         print("limite de publicações:", json.dumps(lim))
+        try:  # página do Facebook: só nomes, números e permissões; nunca a chave
+            pm = req("GET", "https://graph.facebook.com/v23.0/me/permissions?" + urllib.parse.urlencode({"access_token": tk}))["data"]
+            print("permissões:", ", ".join(sorted(x["permission"] for x in pm if x.get("status") == "granted")))
+            pg = req("GET", "https://graph.facebook.com/v23.0/me/accounts?" + urllib.parse.urlencode({"fields": "id,name,tasks", "access_token": tk}))["data"]
+            print("páginas:", json.dumps(pg, ensure_ascii=False))
+        except Exception as e:
+            print("páginas: não consegui ler", str(e)[:300])
         try:  # validade e permissões da chave (a chave em si nunca é mostrada)
             dt = req("GET", "https://graph.facebook.com/debug_token?" + urllib.parse.urlencode({"input_token": tk, "access_token": tk}))["data"]
             dia = lambda v: datetime.fromtimestamp(v, timezone.utc).isoformat() if v else "não vence"
