@@ -2,7 +2,7 @@ name: publicar
 on:
   schedule:
     # horários em UTC (Brasília = menos 3 h). O GitHub atrasa ou pula rodadas: várias antes de cada vídeo, e a rodada espera a hora certa
-    - cron: "13 10,11,13,14 * * *"   # antes das 12h
+    - cron: "13,43 3-14 * * *"   # da 0h13 às 11h43 de Brasília: o GitHub chega a atrasar 6 a 7 h; a que começar depois das 6h45 espera até as 12h
     - cron: "37 16,17,19,20,21 * * *"   # sobras do meio-dia e antes das 19h
     - cron: "47 22,23 * * *"   # sobras das 19h
   workflow_dispatch:
