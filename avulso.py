@@ -10,6 +10,13 @@ tk = p.token()
 uid, nome = p.detecta(tk)
 if nome != p.CONTA:
     sys.exit(f"PAROU: a chave é da conta @{nome}")
+if "--story" in sys.argv:  # story: vídeo de até 60 s, sem legenda nem link (a API não permite figurinha)
+    cid = p.req("POST", f"{p.API}/{uid}/media", {"media_type": "STORIES", "video_url": p.url(it["story"]), "access_token": tk})["id"]
+    p.espera_pronto(cid, tk)
+    mid = p.req("POST", f"{p.API}/{uid}/media_publish", {"creation_id": cid, "access_token": tk})["id"]
+    print("story publicado:", mid)
+    print("no ar:", p.req("GET", f"{p.API}/{uid}/stories?" + urllib.parse.urlencode({"fields": "id,permalink,timestamp", "access_token": tk})).get("data"))
+    sys.exit(0)
 ja = p.req("GET", f"{p.API}/{uid}/media?" + urllib.parse.urlencode({"fields": "id,caption,permalink", "limit": 50, "access_token": tk}))["data"]
 for m in ja:
     if (m.get("caption") or "").strip()[:70] == it["legenda"].strip()[:70]:

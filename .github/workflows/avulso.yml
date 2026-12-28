@@ -2,6 +2,11 @@ name: avulso
 # Publica na hora o post de avulso.json. Só roda à mão, nunca sozinho.
 on:
   workflow_dispatch:
+    inputs:
+      story:
+        description: "Publicar no story (em vez do Reels)"
+        type: boolean
+        default: false
 permissions:
   contents: read
 concurrency:
@@ -13,6 +18,12 @@ jobs:
     timeout-minutes: 20
     steps:
       - uses: actions/checkout@v4
+        with:
+          sparse-checkout: |
+            /*
+            !/midia/
+          sparse-checkout-cone-mode: false
+          filter: "blob:none"
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
@@ -20,4 +31,4 @@ jobs:
         env:
           IG_TOKEN: ${{ secrets.IG_TOKEN }}
           IG_TOKEN_KEY: ${{ secrets.IG_TOKEN_KEY }}
-        run: python avulso.py
+        run: python avulso.py ${{ inputs.story && '--story' || '' }}
