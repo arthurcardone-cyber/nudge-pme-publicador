@@ -1,7 +1,7 @@
 {
  "conta": "nudgepme_ia",
- "lido_em": "2026-12-28T12:54:21.237553+00:00",
- "seguidores": 5,
+ "lido_em": "2026-12-28T20:19:05.478222+00:00",
+ "seguidores": 6,
  "historico": [
   {
    "dia": "2026-12-26",
@@ -15,11 +15,41 @@
   },
   {
    "dia": "2026-12-28",
-   "seguidores": 5,
+   "seguidores": 6,
    "posts": 12
   }
  ],
  "posts": [
+  {
+   "id": "18253281499313213",
+   "data": "2026-12-28T15:00:45+0000",
+   "tipo": "REELS",
+   "link": "https://www.instagram.com/reel/DhfxjavhX8W/",
+   "legenda": "\"Qual o melhor plano de saúde?\" \"O que atende às suas necessidades!\"  Tá. Então começa pel",
+   "curtidas": 1,
+   "comentarios": 0,
+   "pelo_robo": true,
+   "alcance": null,
+   "visualizacoes": null,
+   "salvos": null,
+   "compartilhamentos": null,
+   "seguiram": null
+  },
+  {
+   "id": "18127778510105415",
+   "data": "2026-12-28T13:48:16+0000",
+   "tipo": "REELS",
+   "link": "https://www.instagram.com/reel/DhfpRNfqyX7/",
+   "legenda": "Agora dá para cotar o plano de saúde da empresa sozinho, sem falar com ninguém.  Você toca",
+   "curtidas": 1,
+   "comentarios": 0,
+   "pelo_robo": false,
+   "alcance": null,
+   "visualizacoes": null,
+   "salvos": null,
+   "compartilhamentos": null,
+   "seguiram": null
+  },
   {
    "id": "18125677043586345",
    "data": "2026-12-27T22:00:42+0000",
