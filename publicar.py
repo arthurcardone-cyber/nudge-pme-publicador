@@ -17,6 +17,8 @@ Uso local:
 import json, os, subprocess, sys, time, urllib.parse, urllib.request
 from datetime import datetime, timedelta, timezone
 
+import facebook
+
 API = "https://graph.instagram.com/v23.0"   # trocado em detecta() se a chave for do tipo Facebook
 IG_USER_ID = os.environ.get("IG_USER_ID", "17841439867500484")
 CONTA = "nudgepme_ia"  # trava: não publica em nenhuma outra conta
@@ -154,12 +156,14 @@ def main():
     pub_path = os.path.join(AQUI, "publicados.json")
     pub = json.load(open(pub_path, encoding="utf-8")) if os.path.exists(pub_path) else {}
     agora = datetime.now(timezone.utc)
+    # publicado no Instagram = tem "status"; o campo "facebook" sozinho não conta
+    no_ig = lambda i: bool(pub.get(i, {}).get("status"))
 
     if "--conferir" in sys.argv:
         for it in agenda:
             q = datetime.fromisoformat(it["quando"])
             falta = [a for a in it["arquivos"] + ([it["capa"]] if it.get("capa") else []) if not os.path.exists(os.path.join(AQUI, a))]
-            st = "PUBLICADO" if it["id"] in pub else ("ARQUIVO FALTANDO " + str(falta) if falta else "ok")
+            st = "PUBLICADO" if no_ig(it["id"]) else ("ARQUIVO FALTANDO " + str(falta) if falta else "ok")
             print(f"{q:%d/%m %H:%M}  {it['tipo']:9} {'grid' if it.get('grid', it['tipo'] != 'reel') else 'só reels'}  {it['id']:28} {len(it['legenda']):4} car.  {st}")
         return
 
@@ -209,6 +213,7 @@ def main():
             print("chave: tipo", dt.get("type"), "| vence:", dia(dt.get("expires_at")), "| acesso aos dados até:", dia(dt.get("data_access_expires_at")), "| permissões:", dt.get("scopes"))
         except Exception as e:
             print("validade da chave: não consegui ler", str(e)[:200].replace(tk, "***"))
+        facebook.teste(IG_USER_ID)
         print("TESTE OK: nada foi publicado")
         return
 
@@ -224,25 +229,29 @@ def main():
         return
 
     # espera o próximo vídeo, se faltar pouco, para sair no horário certo
-    prox = min((q for it in agenda if it["id"] not in pub and (q := datetime.fromisoformat(it["quando"])) > agora), default=None)
-    atrasado = any(it["id"] not in pub and datetime.fromisoformat(it["quando"]) <= agora for it in agenda)
+    prox = min((q for it in agenda if not no_ig(it["id"]) and (q := datetime.fromisoformat(it["quando"])) > agora), default=None)
+    atrasado = any(not no_ig(it["id"]) and datetime.fromisoformat(it["quando"]) <= agora for it in agenda)
     if prox and not atrasado and prox - agora <= ESPERA_MAX:
         print(f"esperando até {prox:%d/%m %H:%M}", flush=True)
         time.sleep((prox - agora).total_seconds() + 5)
         agora = datetime.now(timezone.utc)
 
+    def salvar():
+        with open(pub_path, "w", encoding="utf-8") as f:
+            json.dump(pub, f, ensure_ascii=False, indent=1)
+
     erros = 0
     for it in sorted(agenda, key=lambda x: x["quando"]):
         q = datetime.fromisoformat(it["quando"])
-        if it["id"] in pub or q > agora:
+        if no_ig(it["id"]) or q > agora:
             continue
         if agora - q > ATRASO_MAX:
             print(f"pulado (passou do horário há mais de 12 h): {it['id']}")
-            pub[it["id"]] = {"status": "pulado", "em": agora.isoformat()}
+            pub.setdefault(it["id"], {}).update(status="pulado", em=agora.isoformat())
             continue
         try:
             mid = publica(it, uid, tk)
-            pub[it["id"]] = {"status": "publicado", "media_id": mid, "em": agora.isoformat()}
+            pub.setdefault(it["id"], {}).update(status="publicado", media_id=mid, em=agora.isoformat())
             print("publicado:", it["id"], mid)
         except Exception as e:
             erros += 1
@@ -250,7 +259,13 @@ def main():
             if it.get("sequencia"):  # mosaico: um quadrado fora de ordem estraga o desenho
                 print("parou: o mosaico precisa sair em ordem")
                 break
-        json.dump(pub, open(pub_path, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+        salvar()
+
+    # Facebook por último e isolado: um erro aqui nunca muda o resultado do Instagram
+    try:
+        facebook.rodar(agenda, pub, agora, ATRASO_MAX, BASE, IG_USER_ID, salvar)
+    except Exception as e:
+        print("::warning::facebook: erro inesperado:", type(e).__name__)
 
     # renova o token uma vez por semana (segunda-feira, na primeira rodada depois das 9h UTC)
     if TIPO == "instagram" and os.environ.get("IG_TOKEN_KEY") and agora.weekday() == 0 and 9 <= agora.hour < 10:
