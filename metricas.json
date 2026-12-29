@@ -1,7 +1,7 @@
 {
  "conta": "nudgepme_ia",
- "lido_em": "2026-12-28T20:19:05.478222+00:00",
- "seguidores": 6,
+ "lido_em": "2026-12-29T17:31:25.862647+00:00",
+ "seguidores": 25,
  "historico": [
   {
    "dia": "2026-12-26",
@@ -17,9 +17,44 @@
    "dia": "2026-12-28",
    "seguidores": 6,
    "posts": 12
+  },
+  {
+   "dia": "2026-12-29",
+   "seguidores": 25,
+   "posts": 12
   }
  ],
  "posts": [
+  {
+   "id": "17908767063610124",
+   "data": "2026-12-29T15:00:42+0000",
+   "tipo": "REELS",
+   "link": "https://www.instagram.com/reel/DhiWWO9tzmD/",
+   "legenda": "R$ 1.000 por mês hoje. R$ 1.882 daqui a cinco anos. No mesmo plano.  Quando foi a última v",
+   "curtidas": 0,
+   "comentarios": 0,
+   "pelo_robo": true,
+   "alcance": null,
+   "visualizacoes": null,
+   "salvos": null,
+   "compartilhamentos": null,
+   "seguiram": null
+  },
+  {
+   "id": "17998620990079447",
+   "data": "2026-12-28T23:00:07+0000",
+   "tipo": "REELS",
+   "link": "https://www.instagram.com/reel/DhgoannSYte/",
+   "legenda": "Consulta só daqui a dois meses? O plano tem prazo.  Clínico geral: até 7 dias úteis Outras",
+   "curtidas": 1,
+   "comentarios": 0,
+   "pelo_robo": true,
+   "alcance": null,
+   "visualizacoes": null,
+   "salvos": null,
+   "compartilhamentos": null,
+   "seguiram": null
+  },
   {
    "id": "18253281499313213",
    "data": "2026-12-28T15:00:45+0000",
@@ -41,7 +76,7 @@
    "tipo": "REELS",
    "link": "https://www.instagram.com/reel/DhfpRNfqyX7/",
    "legenda": "Agora dá para cotar o plano de saúde da empresa sozinho, sem falar com ninguém.  Você toca",
-   "curtidas": 1,
+   "curtidas": 3,
    "comentarios": 0,
    "pelo_robo": false,
    "alcance": null,
