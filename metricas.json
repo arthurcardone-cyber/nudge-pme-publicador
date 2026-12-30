@@ -1,7 +1,7 @@
 {
  "conta": "nudgepme_ia",
- "lido_em": "2026-12-29T17:31:25.862647+00:00",
- "seguidores": 25,
+ "lido_em": "2026-12-30T17:16:51.553231+00:00",
+ "seguidores": 40,
  "historico": [
   {
    "dia": "2026-12-26",
@@ -22,9 +22,44 @@
    "dia": "2026-12-29",
    "seguidores": 25,
    "posts": 12
+  },
+  {
+   "dia": "2026-12-30",
+   "seguidores": 40,
+   "posts": 12
   }
  ],
  "posts": [
+  {
+   "id": "18024121958976955",
+   "data": "2026-12-30T15:01:13+0000",
+   "tipo": "REELS",
+   "link": "https://www.instagram.com/reel/Dhk7NhTy7a0/",
+   "legenda": "Plano barato é bom. Mas atende no seu hospital?  Digite o nome dele no mapa e veja quais p",
+   "curtidas": 2,
+   "comentarios": 0,
+   "pelo_robo": true,
+   "alcance": null,
+   "visualizacoes": null,
+   "salvos": null,
+   "compartilhamentos": null,
+   "seguiram": null
+  },
+  {
+   "id": "18124343090326529",
+   "data": "2026-12-29T22:00:43+0000",
+   "tipo": "REELS",
+   "link": "https://www.instagram.com/reel/DhjGa1_IDbB/",
+   "legenda": "Achou um plano melhor? Calma. Não cancele o velho ainda.  1. O plano novo começa a valer. ",
+   "curtidas": 2,
+   "comentarios": 0,
+   "pelo_robo": true,
+   "alcance": null,
+   "visualizacoes": null,
+   "salvos": null,
+   "compartilhamentos": null,
+   "seguiram": null
+  },
   {
    "id": "17908767063610124",
    "data": "2026-12-29T15:00:42+0000",
@@ -76,7 +111,7 @@
    "tipo": "REELS",
    "link": "https://www.instagram.com/reel/DhfpRNfqyX7/",
    "legenda": "Agora dá para cotar o plano de saúde da empresa sozinho, sem falar com ninguém.  Você toca",
-   "curtidas": 3,
+   "curtidas": 4,
    "comentarios": 0,
    "pelo_robo": false,
    "alcance": null,
