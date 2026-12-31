@@ -1,7 +1,7 @@
 {
  "conta": "nudgepme_ia",
- "lido_em": "2026-12-30T17:16:51.553231+00:00",
- "seguidores": 40,
+ "lido_em": "2026-12-31T17:30:10.130312+00:00",
+ "seguidores": 52,
  "historico": [
   {
    "dia": "2026-12-26",
@@ -27,9 +27,44 @@
    "dia": "2026-12-30",
    "seguidores": 40,
    "posts": 12
+  },
+  {
+   "dia": "2026-12-31",
+   "seguidores": 52,
+   "posts": 12
   }
  ],
  "posts": [
+  {
+   "id": "17956588566351312",
+   "data": "2026-12-31T15:00:42+0000",
+   "tipo": "REELS",
+   "link": "https://www.instagram.com/reel/Dhnf8UnhLut/",
+   "legenda": "\"Meu plano tá caro?\" \"Depende.\"  Depende da idade, da cidade, da operadora e da rede. Por ",
+   "curtidas": 1,
+   "comentarios": 0,
+   "pelo_robo": true,
+   "alcance": null,
+   "visualizacoes": null,
+   "salvos": null,
+   "compartilhamentos": null,
+   "seguiram": null
+  },
+  {
+   "id": "18158512540558603",
+   "data": "2026-12-30T22:00:41+0000",
+   "tipo": "REELS",
+   "link": "https://www.instagram.com/reel/DhlrNOqt2GP/",
+   "legenda": "Assinei hoje. Uso quando? Depende do quê:  Urgência: 24 horas Internação: até 180 dias Par",
+   "curtidas": 2,
+   "comentarios": 0,
+   "pelo_robo": true,
+   "alcance": null,
+   "visualizacoes": null,
+   "salvos": null,
+   "compartilhamentos": null,
+   "seguiram": null
+  },
   {
    "id": "18024121958976955",
    "data": "2026-12-30T15:01:13+0000",
@@ -156,7 +191,7 @@
    "tipo": "REELS",
    "link": "https://www.instagram.com/reel/DhbYByRv5Rc/",
    "legenda": "Você pediu um preço. Ganhou catorze ligações.  Na Nudge, você vê o preço sem deixar telefo",
-   "curtidas": 3,
+   "curtidas": 4,
    "comentarios": 0,
    "pelo_robo": true,
    "alcance": null,
