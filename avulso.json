@@ -1,9 +1,10 @@
 {
- "id": "avulso-cote-sozinho",
+ "id": "avulso-tem-cnpj",
  "tipo": "reel",
  "grid": false,
- "arquivos": ["midia/avulso-cote-sozinho/video.mp4"],
- "story": "midia/avulso-cote-sozinho/story.mp4",
- "capa": "midia/avulso-cote-sozinho/capa.jpg",
- "legenda": "Agora dá para cotar o plano de saúde da empresa sozinho, sem falar com ninguém.\n\nVocê toca nas idades e os preços aparecem. Sem cadastro, sem telefone.\n\nTesta aí: link na bio.\n\nOs valores podem mudar após a análise da operadora.\n\nOs planos e valores do vídeo são fictícios.\n\n#planodesaude #planoempresarial #empresas #empreendedorismo"
+ "arquivos": [
+  "midia/avulso-tem-cnpj/video.mp4"
+ ],
+ "capa": "midia/avulso-tem-cnpj/capa.jpg",
+ "legenda": "Tem CNPJ? Veja quanto custa o plano de saúde da sua empresa.\n\nToque nas idades e os preços aparecem. Sem cadastro, sem telefone.\n\nPlano de saúde empresarial até 29 vidas. Os valores podem mudar após a análise da operadora. MEI precisa de pelo menos 6 meses de CNPJ.\n\nOs planos e valores do vídeo são fictícios. Voz gerada por IA.\n\n#planodesaude #planoempresarial #empresas"
 }
