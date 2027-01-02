@@ -340,5 +340,103 @@
   ],
   "capa": "midia/2027-01-05-12h-video-16/capa.jpg",
   "legenda": "Coparticipação é dividir a conta com o plano: a mensalidade é menor, e você paga uma parte quando usa.\n\nUsa pouco? Pode compensar. Usa muito? Faça a conta dos dois jeitos antes de escolher.\n\nNo nosso site você vê os planos com e sem coparticipação. Sem cadastro. Link na bio.\n\nValores do vídeo são fictícios. O valor por uso e o limite mudam em cada operadora.\nVoz gerada por IA.\n\n#planodesaude #coparticipacao #planoempresarial #empresas"
+ },
+ {
+  "id": "2027-01-02-19h-carrossel-5-perguntas",
+  "quando": "2027-01-02T19:00:00-03:00",
+  "tipo": "carrossel",
+  "grid": true,
+  "sequencia": true,
+  "arquivos": [
+   "midia/2027-01-02-19h-carrossel-5-perguntas/1.jpg",
+   "midia/2027-01-02-19h-carrossel-5-perguntas/2.jpg",
+   "midia/2027-01-02-19h-carrossel-5-perguntas/3.jpg",
+   "midia/2027-01-02-19h-carrossel-5-perguntas/4.jpg",
+   "midia/2027-01-02-19h-carrossel-5-perguntas/5.jpg",
+   "midia/2027-01-02-19h-carrossel-5-perguntas/6.jpg",
+   "midia/2027-01-02-19h-carrossel-5-perguntas/7.jpg"
+  ],
+  "legenda": "Vai assinar um plano de saúde para a empresa? Faça estas 5 perguntas antes.\n\nSalve este post para o dia. E conta aqui: qual delas você nunca tinha feito?\n\n#planodesaude #planoempresarial #empresas"
+ },
+ {
+  "id": "2027-01-03-19h-carrossel-coparticipacao",
+  "quando": "2027-01-03T19:00:00-03:00",
+  "tipo": "carrossel",
+  "grid": true,
+  "sequencia": true,
+  "arquivos": [
+   "midia/2027-01-03-19h-carrossel-coparticipacao/1.jpg",
+   "midia/2027-01-03-19h-carrossel-coparticipacao/2.jpg",
+   "midia/2027-01-03-19h-carrossel-coparticipacao/3.jpg",
+   "midia/2027-01-03-19h-carrossel-coparticipacao/4.jpg",
+   "midia/2027-01-03-19h-carrossel-coparticipacao/5.jpg",
+   "midia/2027-01-03-19h-carrossel-coparticipacao/6.jpg",
+   "midia/2027-01-03-19h-carrossel-coparticipacao/7.jpg"
+  ],
+  "legenda": "Mensalidade menor nem sempre é conta menor. Depende de quanto você usa.\n\nPasse as imagens e veja a conta. Você prefere pagar mais todo mês ou só quando usa?\n\nExemplo com valores fictícios. O valor por uso e o limite mudam em cada operadora.\n\n#planodesaude #coparticipacao #planoempresarial #empresas"
+ },
+ {
+  "id": "2027-01-04-19h-carrossel-cote-sozinho",
+  "quando": "2027-01-04T19:00:00-03:00",
+  "tipo": "carrossel",
+  "grid": true,
+  "sequencia": true,
+  "arquivos": [
+   "midia/2027-01-04-19h-carrossel-cote-sozinho/1.jpg",
+   "midia/2027-01-04-19h-carrossel-cote-sozinho/2.jpg",
+   "midia/2027-01-04-19h-carrossel-cote-sozinho/3.jpg",
+   "midia/2027-01-04-19h-carrossel-cote-sozinho/4.jpg",
+   "midia/2027-01-04-19h-carrossel-cote-sozinho/5.jpg"
+  ],
+  "legenda": "Dá para cotar o plano da empresa sozinho, sem cadastro e sem receber ligação.\n\nToque nas idades, veja os preços e procure o seu hospital. Link na bio.\n\nPlano de saúde empresarial até 29 vidas. Os planos e valores das imagens são fictícios. No site, os valores podem mudar após a análise da operadora.\n\n#planodesaude #planoempresarial #empresas #comparadordeplanos"
+ },
+ {
+  "id": "2027-01-05-19h-carrossel-trocar-de-plano",
+  "quando": "2027-01-05T19:00:00-03:00",
+  "tipo": "carrossel",
+  "grid": true,
+  "sequencia": true,
+  "arquivos": [
+   "midia/2027-01-05-19h-carrossel-trocar-de-plano/1.jpg",
+   "midia/2027-01-05-19h-carrossel-trocar-de-plano/2.jpg",
+   "midia/2027-01-05-19h-carrossel-trocar-de-plano/3.jpg",
+   "midia/2027-01-05-19h-carrossel-trocar-de-plano/4.jpg",
+   "midia/2027-01-05-19h-carrossel-trocar-de-plano/5.jpg",
+   "midia/2027-01-05-19h-carrossel-trocar-de-plano/6.jpg"
+  ],
+  "legenda": "Achou um plano melhor? Calma: a ordem da troca importa.\n\nSalve este post para o dia da troca e mande para quem está pensando em mudar.\n\nConfira no contrato o prazo de aviso e a regra de multa. A redução da carência depende da análise da operadora.\n\n#planodesaude #trocadeplano #planoempresarial #empresas"
+ },
+ {
+  "id": "2027-01-06-19h-carrossel-prazo-para-atender",
+  "quando": "2027-01-06T19:00:00-03:00",
+  "tipo": "carrossel",
+  "grid": true,
+  "sequencia": true,
+  "arquivos": [
+   "midia/2027-01-06-19h-carrossel-prazo-para-atender/1.jpg",
+   "midia/2027-01-06-19h-carrossel-prazo-para-atender/2.jpg",
+   "midia/2027-01-06-19h-carrossel-prazo-para-atender/3.jpg",
+   "midia/2027-01-06-19h-carrossel-prazo-para-atender/4.jpg",
+   "midia/2027-01-06-19h-carrossel-prazo-para-atender/5.jpg",
+   "midia/2027-01-06-19h-carrossel-prazo-para-atender/6.jpg"
+  ],
+  "legenda": "Consulta só daqui a dois meses? O plano tem prazo para atender você.\n\nSalve este post para quando precisar.\n\nFonte: ANS, RN 566. Vale com a carência cumprida e para um profissional da rede, não necessariamente o da sua escolha.\n\n#planodesaude #ans #planoempresarial #empresas"
+ },
+ {
+  "id": "2027-01-07-19h-carrossel-por-que-o-preco-muda",
+  "quando": "2027-01-07T19:00:00-03:00",
+  "tipo": "carrossel",
+  "grid": true,
+  "sequencia": true,
+  "arquivos": [
+   "midia/2027-01-07-19h-carrossel-por-que-o-preco-muda/1.jpg",
+   "midia/2027-01-07-19h-carrossel-por-que-o-preco-muda/2.jpg",
+   "midia/2027-01-07-19h-carrossel-por-que-o-preco-muda/3.jpg",
+   "midia/2027-01-07-19h-carrossel-por-que-o-preco-muda/4.jpg",
+   "midia/2027-01-07-19h-carrossel-por-que-o-preco-muda/5.jpg",
+   "midia/2027-01-07-19h-carrossel-por-que-o-preco-muda/6.jpg",
+   "midia/2027-01-07-19h-carrossel-por-que-o-preco-muda/7.jpg"
+  ],
+  "legenda": "O plano do vizinho custa menos? Pode ser a idade, a cidade, os hospitais, o quarto ou a coparticipação.\n\nVeja o preço com as idades da sua empresa, sem cadastro. Link na bio.\n\nOs valores podem mudar após a análise da operadora.\n\n#planodesaude #planoempresarial #empresas"
  }
 ]
