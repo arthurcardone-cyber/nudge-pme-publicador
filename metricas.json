@@ -1,7 +1,7 @@
 {
  "conta": "nudgepme_ia",
- "lido_em": "2027-01-01T17:43:01.399833+00:00",
- "seguidores": 65,
+ "lido_em": "2027-01-02T16:34:42.283250+00:00",
+ "seguidores": 85,
  "historico": [
   {
    "dia": "2026-12-26",
@@ -37,9 +37,59 @@
    "dia": "2027-01-01",
    "seguidores": 65,
    "posts": 12
+  },
+  {
+   "dia": "2027-01-02",
+   "seguidores": 85,
+   "posts": 12
   }
  ],
  "posts": [
+  {
+   "id": "17921555679481672",
+   "data": "2027-01-02T15:53:48+0000",
+   "tipo": "REELS",
+   "link": "https://www.instagram.com/reel/Dhsvm3iM8OX/",
+   "legenda": "Tem CNPJ? Veja quanto custa o plano de saúde da sua empresa.  Toque nas idades e os preços",
+   "curtidas": 1,
+   "comentarios": 0,
+   "pelo_robo": false,
+   "alcance": null,
+   "visualizacoes": null,
+   "salvos": null,
+   "compartilhamentos": null,
+   "seguiram": null
+  },
+  {
+   "id": "18127698913945543",
+   "data": "2027-01-02T15:01:34+0000",
+   "tipo": "REELS",
+   "link": "https://www.instagram.com/reel/DhspoqPByWg/",
+   "legenda": "Dois planos com a mesma rede. Um custa mais todo mês. O outro custa menos, mas cobra um po",
+   "curtidas": 1,
+   "comentarios": 0,
+   "pelo_robo": true,
+   "alcance": null,
+   "visualizacoes": null,
+   "salvos": null,
+   "compartilhamentos": null,
+   "seguiram": null
+  },
+  {
+   "id": "18136812319692304",
+   "data": "2027-01-01T22:00:43+0000",
+   "tipo": "REELS",
+   "link": "https://www.instagram.com/reel/Dhq0zLIO4bt/",
+   "legenda": "Negaram o exame. O reembolso não caiu. O reajuste veio alto. Para quem você pergunta?  Na ",
+   "curtidas": 0,
+   "comentarios": 0,
+   "pelo_robo": true,
+   "alcance": null,
+   "visualizacoes": null,
+   "salvos": null,
+   "compartilhamentos": null,
+   "seguiram": null
+  },
   {
    "id": "18139639411743556",
    "data": "2027-01-01T15:01:04+0000",
@@ -256,7 +306,7 @@
    "tipo": "FEED",
    "link": "https://www.instagram.com/p/DhZMqPpGvQv/",
    "legenda": "A gente compara planos de saúde de 10 operadoras para empresas de 1 a 29 vidas. Você vê pr",
-   "curtidas": 7,
+   "curtidas": 8,
    "comentarios": 0,
    "pelo_robo": true,
    "alcance": null,
